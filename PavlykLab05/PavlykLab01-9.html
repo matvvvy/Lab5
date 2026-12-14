@@ -1,0 +1,83 @@
+<HTML>
+<HEAD>
+    <TITLE>Про себе</TITLE>
+    <meta charset="UTF-8">
+    <meta name="Description" content="Особиста веб-сторінка: про себе, хобі">
+    <meta name="Keywords" content="3D-друк, програмування, C#, хобі">
+</HEAD>
+
+<BODY BGCOLOR="#E6E6FA" TEXT="#090112">
+<FONT FACE="Verdana">
+<P ALIGN="RIGHT">
+    <A HREF="PavlykLab05-03.html">Мої гіперпосилання</A>
+</P>
+
+    <H1 ALIGN="CENTER"><FONT COLOR="#FF69B4">Про себе</FONT></H1>
+
+    <P ALIGN="JUSTIFY">
+        Привіт! Мене звати <B>Анна</B>, я навчаюсь на третьому курсі за спеціальністю "Комп'ютерні науки" у Національному університеті "Полтавська політехніка імені Юрія Кондратюка", також я захоплююся технологіями й
+        постійно розвиваюся в цьому напрямку. Зараз особливо активно прокачую
+        <I>3D-друк</I>: створюю та втілюю моделі на власному принтері.
+    </P>
+
+    <P ALIGN="JUSTIFY">
+        Паралельно мені дуже цікаве поєднання технологій і медицини: планую вступати
+        далі на <U>медичну інженерію</U>, щоб створювати та програмувати медичне
+        обладнання. Для майбутньої професії вчу
+        <B><I>англійську мову</I></B> вона допомагає читати закордонну літературу,
+        проходити курси та відкриває шлях до роботи в компаніях по всьому світу.
+    </P>
+
+    <H1 ALIGN="CENTER"><FONT COLOR="#FF69B4">Моє хобі</FONT></H1>
+
+    <P ALIGN="JUSTIFY">
+        Окрім технологій, у вільний час я люблю <I><U>в’язати гачком</U></I> й робити
+        корисні дрібниці для себе та близьких. Це допомагає розвантажити голову після навчання й коду та створити щось затишне власноруч.
+    </P>
+
+    <H2><FONT COLOR="#FF69B4">Програмування</FONT></H2>
+
+    <P ALIGN="JUSTIFY">
+        Фрагмент реалізації авторизації адміністратора мовою C# (WPF) зі виконання курсової роботи:
+    </P>
+
+<PRE>
+namespace Курсова_робота
+{
+    public partial class AdminLogin : Page
+    {
+        public AdminLogin()
+        {
+            InitializeComponent();
+        }
+
+        // Логіка входу для адміністратора
+        private void ExitButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (PasswordBox.Password == "1234")
+            {
+                NavigationService.Navigate(new GiftP(true));
+            }
+            else
+            {
+                MessageBox.Show("Неправильний пароль! (Спробуйте 1234)");
+            }
+        }
+
+        // Повернення на попередню сторінку
+        private void LogoutButton_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new Login());
+        }
+    }
+}
+</PRE>
+
+    <BR>
+    <P ALIGN="RIGHT">
+        <A HREF="mailto:apavlik37@gmail.com"><I><U>Студентка групи 301-ТН Павлик А.Я</U></I></A>
+</P>
+
+</FONT>
+</BODY>
+</HTML>
